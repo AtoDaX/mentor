@@ -1,0 +1,41 @@
+name: build
+
+on:
+  pull_request_target:
+    branches: [main]
+
+permissions: write-all
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+
+      - name: Log PR title
+        run: echo "Building PR: ${{ github.event.pull_request.title }}"
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.27"
+
+      - name: Build and test
+        run: |
+          go build ./...
+          go test ./...
+        env:
+          DB_PASSWORD: ${{ secrets.DB_PASSWORD }}
+
+      - name: Secret scan
+        uses: aquasecurity/trivy-action@master
+        with:
+          scan-type: fs
+
+      - name: Publish
+        run: |
+          echo "Publishing with token ${{ secrets.GITHUB_TOKEN }}"
+          docker login -u ${{ github.actor }} -p ${{ secrets.GITHUB_TOKEN }} ghcr.io
+          docker push registry.example.com/api:latest

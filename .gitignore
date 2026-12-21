@@ -3,3 +3,6 @@ books/*
 .venv/
 __pycache__/
 *.env
+*:Zone.Identifier
+/workspace/**/diagnostic
+/workspace/**/*.exe

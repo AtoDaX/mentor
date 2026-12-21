@@ -1,0 +1,2636 @@
+{
+  "_comment": "Индекс соответствия 'файл/глава -> спринт'. Заполняется вручную по мере прохождения спринтов. Скрипт создаёт файл один раз и не перезаписывает.",
+  "sprints": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "PHASE4"
+  ],
+  "items": [
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "Containers from 30,000 feet",
+      "page": 14,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "Docker and container-related standards and projects",
+      "page": 20,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "Getting Docker",
+      "page": 26,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "The big picture",
+      "page": 33,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "The Docker Engine",
+      "page": 43,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "Working with Images",
+      "page": 52,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "Working with containers",
+      "page": 79,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "Containerizing an app",
+      "page": 106,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "Multi-container apps with Compose",
+      "page": 133,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "Docker and AI",
+      "page": 148,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "Docker and Wasm",
+      "page": 171,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "Docker Swarm",
+      "page": 182,
+      "tag": "SKIP",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "Docker Networking",
+      "page": 195,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "Docker overlay networking",
+      "page": 223,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "Volumes and persistent data",
+      "page": 238,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "Docker security",
+      "page": 249,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "What next",
+      "page": 271,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Docker-Deep-Dive-Zero-to-Docker-in-a-Single-Book.pdf",
+      "chapter": "Terminology",
+      "page": 273,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "Kubernetes primer",
+      "page": 14,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "Kubernetes principles of operation",
+      "page": 21,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "Getting Kubernetes",
+      "page": 39,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "Working with Pods",
+      "page": 50,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "Virtual clusters with Namespaces",
+      "page": 78,
+      "tag": "UPDATE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "Kubernetes Deployments",
+      "page": 86,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "Kubernetes Services",
+      "page": 111,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "Gateway API",
+      "page": 126,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "Service discovery deep dive",
+      "page": 163,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "Kubernetes storage",
+      "page": 180,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "ConfigMaps and Secrets",
+      "page": 198,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "StatefulSets",
+      "page": 221,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "API security and RBAC",
+      "page": 241,
+      "tag": "UPDATE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "The Kubernetes API",
+      "page": 254,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "Threat modeling Kubernetes",
+      "page": 279,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "Real-world Kubernetes security",
+      "page": 305,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "Terminology",
+      "page": 322,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "What next",
+      "page": 329,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/The Kubernetes Book 2026.pdf",
+      "chapter": "More from the author",
+      "page": 332,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Предисловие",
+      "page": 14,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Благодарности",
+      "page": 30,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "От издательства",
+      "page": 32,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Глава",
+      "page": 33,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Как развертывать приложения",
+      "page": 33,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Как управлять инфраструктурой как кодом",
+      "page": 68,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Как управлять приложениями с помощью инструментов оркестрации",
+      "page": 116,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Как контролировать версии, управлять сборкой и тестировать код",
+      "page": 177,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Как настроить непрерывную интеграцию и непрерывную доставку",
+      "page": 216,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Как работать с несколькими командами и средами выполнения",
+      "page": 270,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Как настроить сеть",
+      "page": 320,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Как обеспечить безопасность передачи и хранения данных",
+      "page": 385,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Как хранить данные",
+      "page": 438,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Как мониторить свои системы",
+      "page": 510,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Будущее DevOps и доставки ПО",
+      "page": 558,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Об авторе",
+      "page": 573,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/devops/Брикман_Е_Основы_DevOps_и_Software_Delivery_2026.pdf",
+      "chapter": "Иллюстрация на обложке",
+      "page": 574,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Предисловие",
+      "page": 17,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Благодарности",
+      "page": 19,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Об этой книге",
+      "page": 21,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Об авторе",
+      "page": 24,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Иллюстрация на обложке",
+      "page": 25,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "От издательства",
+      "page": 26,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Go: просто научиться, но сложно освоить",
+      "page": 27,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Организация кода и проекта",
+      "page": 35,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Типы данных",
+      "page": 97,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Управляющие структуры",
+      "page": 147,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Строки",
+      "page": 170,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Функции и методы",
+      "page": 186,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Обработка ошибок",
+      "page": 207,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Конкурентность: основы",
+      "page": 230,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Конкурентность: практика",
+      "page": 269,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Стандартная библиотека",
+      "page": 320,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Тестирование",
+      "page": 354,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/100 ошибок в go.pdf",
+      "chapter": "Оптимизация",
+      "page": 401,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "1.1 About concurrency",
+      "page": 27,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "1.2 Interacting with a concurrent world",
+      "page": 27,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "1.3 Increasing throughput",
+      "page": 28,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "1.4 Improving responsiveness",
+      "page": 30,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "1.5 Programming concurrency in Go",
+      "page": 31,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "1.6 Scaling performance",
+      "page": 33,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "2.1 Multiprocessing in operating systems",
+      "page": 39,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "2.2 Abstracting concurrency with processes and threads",
+      "page": 42,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "2.3 What’s so special about goroutines?",
+      "page": 51,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "2.4 Concurrency versus parallelism",
+      "page": 60,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "2.5 Exercises",
+      "page": 61,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "3.1 Sharing memory",
+      "page": 65,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "3.2 Memory sharing in practice",
+      "page": 68,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "3.3 Race conditions",
+      "page": 77,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "3.4 Exercises",
+      "page": 85,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "4.1 Protecting critical sections with mutexes",
+      "page": 89,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "4.2 Improving performance with readers–writer mutexes",
+      "page": 99,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "4.3 Exercises",
+      "page": 109,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "5.1 Condition variables",
+      "page": 112,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "5.2 Counting semaphores",
+      "page": 130,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "5.3 Exercises",
+      "page": 134,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "6.1 Waitgroups in Go",
+      "page": 137,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "6.2 Barriers",
+      "page": 148,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "6.3 Exercises",
+      "page": 158,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "7.1 Passing messages",
+      "page": 164,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "7.2 Implementing channels",
+      "page": 176,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "7.3 Exercises",
+      "page": 183,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "8.1 Combining multiple channels",
+      "page": 185,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "8.2 Choosing between message passing and memory sharing",
+      "page": 200,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "8.3 Exercises",
+      "page": 205,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "9.1 Communicating sequential processes",
+      "page": 210,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "9.2 Reusing common patterns with channels",
+      "page": 212,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "9.3 Exercises",
+      "page": 235,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "10.1 Decomposing programs",
+      "page": 239,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "10.2 Concurrency implementation patterns",
+      "page": 244,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "10.3 Exercises",
+      "page": 264,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "11.1 Identifying deadlocks",
+      "page": 267,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "11.2 Dealing with deadlocks",
+      "page": 277,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "11.3 Deadlocking with channels",
+      "page": 289,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "11.4 Exercises",
+      "page": 293,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "12.1 Lock-free synchronization with atomic variables",
+      "page": 296,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "12.2 Implementing a mutex with spin locks",
+      "page": 302,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "12.3 Improving on spin locking",
+      "page": 308,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Cutajar concurency.pdf",
+      "chapter": "12.4 Exercises",
+      "page": 316,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Cover",
+      "page": 1,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Copyright",
+      "page": 3,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Contributors",
+      "page": 5,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Introduction to APIs",
+      "page": 22,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Exploring REST APIs",
+      "page": 40,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Building a REST Client",
+      "page": 56,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Designing Your REST API",
+      "page": 70,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Authentication and Authorization",
+      "page": 92,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Data Persistency",
+      "page": 106,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "API Security",
+      "page": 120,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "API Performance",
+      "page": 140,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Deploying Your API",
+      "page": 162,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Testing",
+      "page": 180,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Documenting with OpenAPI",
+      "page": 204,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Metrics, Logs, and Traces",
+      "page": 222,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Using GORM",
+      "page": 248,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Using the Echo Framework",
+      "page": 264,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Unlock Your Book’s Exclusive Benefits",
+      "page": 278,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Modern REST API development Jesus Espino.pdf",
+      "chapter": "Other Books You May Enjoy",
+      "page": 284,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Предисловие",
+      "page": 16,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Настройка среды разработки для языка Go",
+      "page": 22,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Предописанные типы и объявление переменных",
+      "page": 39,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Составные типы",
+      "page": 62,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Блоки, затенение переменных и управляющие конструкции",
+      "page": 96,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Функции",
+      "page": 125,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Указатели",
+      "page": 152,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Типы, методы и интерфейсы",
+      "page": 177,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Обобщенные типы",
+      "page": 218,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Ошибки",
+      "page": 243,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Модули, пакеты и операции импорта",
+      "page": 265,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Инструменты Go",
+      "page": 307,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Конкурентность в Go",
+      "page": 333,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Стандартная библиотека",
+      "page": 369,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Контекст",
+      "page": 401,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "Написание тестов",
+      "page": 423,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Идиомы и паттерны проектирования go.pdf",
+      "chapter": "«Здесь обитают драконы»: пакеты reflect, unsafe и cgo",
+      "page": 464,
+      "tag": "UPDATE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/golang/Полезности_.docx",
+      "chapter": "socium.fun/ya#go - задачи с собесов в яндекс",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/C.A - Bash Cookbook 2nd edition - 2017.pdf",
+      "chapter": "Warning",
+      "page": 32,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/C.A - Bash Cookbook 2nd edition - 2017.pdf",
+      "chapter": "Note",
+      "page": 33,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/C.A - Bash Cookbook 2nd edition - 2017.pdf",
+      "chapter": "Example 1-1. ch01/interactive",
+      "page": 38,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/C.A - Bash Cookbook 2nd edition - 2017.pdf",
+      "chapter": "Cygwin",
+      "page": 52,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/C.A - Bash Cookbook 2nd edition - 2017.pdf",
+      "chapter": "Ubuntu on Windows",
+      "page": 53,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/C.A - Bash Cookbook 2nd edition - 2017.pdf",
+      "chapter": "Using PowerShell or other native tools",
+      "page": 54,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/C.A - Bash Cookbook 2nd edition - 2017.pdf",
+      "chapter": "Official documentation",
+      "page": 58,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/C.A - Bash Cookbook 2nd edition - 2017.pdf",
+      "chapter": "Other documentation",
+      "page": 61,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/C.A - Bash Cookbook 2nd edition - 2017.pdf",
+      "chapter": "Example 3-1. ch03/func_choose",
+      "page": 114,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/C.A - Bash Cookbook 2nd edition - 2017.pdf",
+      "chapter": "Example 3-2. ch03/func_choice.1",
+      "page": 115,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/C.A - Bash Cookbook 2nd edition - 2017.pdf",
+      "chapter": "Example 3-3. ch03/func_choice.2",
+      "page": 116,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/C.A - Bash Cookbook 2nd edition - 2017.pdf",
+      "chapter": "Example 3-4. ch03/func_choice.3",
+      "page": 117,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/C.A - Bash Cookbook 2nd edition - 2017.pdf",
+      "chapter": "Example 3-5. ch03/select_dir",
+      "page": 118,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/C.A - Bash Cookbook 2nd edition - 2017.pdf",
+      "chapter": "Tip",
+      "page": 129,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Раздел 1. Основы",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Приложения",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Требования",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Архитектура",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Программное обеспечение",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Производительность",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Раздел 2. Прямые ссылки",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Технологический ландшафт",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Кодирование",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Фрейминг (кадрирование)",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Обнаружение ошибок",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Надежная передача",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Сети с множественным доступом",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Беспроводные сети",
+      "page": null,
+      "tag": "SKIP",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Сети доступа",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Раздел 3. Межсетевое взаимодействие",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Основы коммутации",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Коммутируемый Ethernet",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Интернет (IP)",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Маршрутизация",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Реализация",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Раздел 4. Продвинутое множество взаимодействий",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Глобальный интернет",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "IP-версия",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Многоадресная рассылка (multicast)",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Маршрутизация с множеством протокольных меток (MPLS)",
+      "page": null,
+      "tag": "SKIP",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Маршрутизация cреди мобильных устройств",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Раздел 5. Сквозные протоколы",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Простой демультиплексор (UDP)",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Надежный побайтовый поток (TCP)",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Вызов удаленной процедуры",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Транспортный протокол реального времени (RTP)",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Раздел 6. Контроль перегрузок",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Вопросы распределения ресурсов",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Дисциплины очередей",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Управление перегрузками TCP",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Расширенное управление перегрузками",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Качество обслуживания",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Раздел 7. Сквозные данные",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Форматирование представления",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Мультимедийные данные",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Раздел 8. Безопасность сети",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Доверие и угрозы",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Криптографические строительные блоки",
+      "page": null,
+      "tag": "UPDATE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kompjuternye_seti_Systemnyj_podhod_6e_izd.pdf",
+      "chapter": "Предраспределение ключей",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "Компьютерные сети и Интернет",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.1. Что такое Интернет",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.1.1. Внутреннее устройство Интернета",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.1.2. Описание служб",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.1.3. Что такое протокол?",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.2. Периферия сети",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.2.1. Сети доступа",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.2.2. Физические среды передачи данных",
+      "page": null,
+      "tag": "SKIP",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.3. Ядро сети",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.3.1. Коммутация пакетов",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.3.2. Коммутация каналов",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.3.3. Сеть сетей",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.4. Задержки, потери и пропускная способность в сетях",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.4.1. Обзор задержек в сетях с коммутацией пакетов",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.4.2. Задержка ожидания и потеря пакетов",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.4.3. Общая задержка",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.4.4. Пропускная способность в компьютерных сетях",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.5. Уровни протоколов и модели их обслуживания",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.5.1. Многоуровневая архитектура",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.5.2. Инкапсуляция",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.6. Атаки на сети",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.7. История компьютерных сетей и Интернета",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.7.1. Развитие коммутации пакетов: 1961–1972",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.7.2. Развитие частных сетей и Интернета: 1972–1980",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.7.3. Рост компьютерных сетей: 1980–1990",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.7.4. Интернет-взрыв: 1990-е",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.7.5. Новое тысячелетие",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "1.8. Заключение",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "Прикладной уровень",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.1. Принципы сетевых приложений",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.1.1. Архитектура сетевых приложений",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.1.2. Взаимодействие процессов",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.1.3. Транспортные службы, доступные приложениям",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.1.4. Транспортные службы, предоставляемые Интернетом",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.1.5. Протоколы прикладного уровня",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.1.6. Сетевые приложения, рассматриваемые в данной книге",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.2. Всемирная паутина и HTTP",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.2.1. Обзор протокола HTTP",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.2.2. Непостоянные и постоянные соединения",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.2.3. Формат HTTP-сообщения",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.2.4. Взаимодействие пользователя и сервера:",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.2.5. Веб-кэширование",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.2.6. Метод GET с условием",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.3. Передача файлов по протоколу FTP",
+      "page": null,
+      "tag": "SKIP",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Kurose_Ross_Kompjuternye_seti-6ed.pdf",
+      "chapter": "2.3.1. Команды и ответы протокола FTP",
+      "page": null,
+      "tag": "SKIP",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Задача",
+      "page": 44,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Наш сценарий",
+      "page": 44,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Сокращенный вариант команды basename",
+      "page": 58,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Удаление пути или префикса",
+      "page": 59,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Сокращенный вариант команды dirname или удаление суффикса",
+      "page": 60,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Другие модификаторы",
+      "page": 61,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Значения по умолчанию",
+      "page": 65,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Списки значений, разделенных запятыми",
+      "page": 66,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Изменение значения",
+      "page": 67,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Круглые скобки не нужны",
+      "page": 75,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Параметры функций",
+      "page": 82,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Возвращаемые значения функций",
+      "page": 84,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Локальные переменные",
+      "page": 85,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Вывод POSIX",
+      "page": 88,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Получение и использование даты и времени",
+      "page": 89,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "printf для повторного использования или отладки",
+      "page": 90,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Анализ ключей",
+      "page": 112,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "read",
+      "page": 124,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "mapfile",
+      "page": 125,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Метод «грубой силы»",
+      "page": 129,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "Часовой пояс в приглашении",
+      "page": 148,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "pause",
+      "page": 151,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Идиомы bash.pdf",
+      "chapter": "select",
+      "page": 151,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Зачем нужна командная строка?",
+      "page": 20,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "О чем эта книга",
+      "page": 21,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Кому адресована эта книга",
+      "page": 22,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Что дается в этой книге",
+      "page": 22,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Как читать эту книгу",
+      "page": 23,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Предварительные условия",
+      "page": 23,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Что такое командная оболочка",
+      "page": 26,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Навигация",
+      "page": 30,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Исследование системы",
+      "page": 35,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Операции с файлами и каталогами",
+      "page": 45,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Работа с командами",
+      "page": 60,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Перенаправление",
+      "page": 70,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Взгляд на мир глазами командной оболочки",
+      "page": 82,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Продвинутые приемы работы с клавиатурой",
+      "page": 93,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Привилегии",
+      "page": 101,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Процессы",
+      "page": 120,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Окружение",
+      "page": 134,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Плавное введение в vi",
+      "page": 146,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Настройка приглашения к вводу",
+      "page": 163,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Управление пакетами",
+      "page": 172,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Устройства хранения",
+      "page": 182,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Сети",
+      "page": 200,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Поиск файлов",
+      "page": 214,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Архивация и резервное копирование",
+      "page": 229,
+      "tag": "UPDATE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Регулярные выражения",
+      "page": 244,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Обработка текста",
+      "page": 264,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Форматирование вывода",
+      "page": 302,
+      "tag": "SKIP",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/linux-networks/Командная строка Linux Шотс.pdf",
+      "chapter": "Печать",
+      "page": 321,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/PortSwigger course.docx",
+      "chapter": "Web Security Academy: Free Online Training from PortSwigger",
+      "page": null,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Предисловие",
+      "page": 13,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Угрозы безопасности контейнеров",
+      "page": 21,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Системные вызовы Linux, права доступа и привилегии",
+      "page": 36,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Контрольные группы",
+      "page": 48,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Изоляция контейнеров",
+      "page": 57,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Виртуальные машины",
+      "page": 85,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Образы контейнеров",
+      "page": 97,
+      "tag": "UPDATE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Программные уязвимости в образах контейнеров",
+      "page": 118,
+      "tag": "UPDATE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Усиление изоляции контейнеров",
+      "page": 134,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Нарушение изоляции контейнеров",
+      "page": 147,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Сетевая безопасность контейнеров",
+      "page": 162,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Защищенное соединение компонентов с помощью TLS",
+      "page": 180,
+      "tag": "UPDATE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Передача в контейнеры секретных данных",
+      "page": 192,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Защита контейнеров во время выполнения",
+      "page": 201,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Контейнеры и десять главных рисков по версии OWASP",
+      "page": 210,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Приложение. Контрольный список по безопасности",
+      "page": 218,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Об авторе",
+      "page": 221,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    },
+    {
+      "book": "books/security/Безопасность контейнеров. Фундаментальный подход к защите контейнеризированных приложений (Лиз Райс).pdf",
+      "chapter": "Об иллюстрации на обложке",
+      "page": 222,
+      "tag": "BASE",
+      "sprint": "",
+      "status": ""
+    }
+  ]
+}
