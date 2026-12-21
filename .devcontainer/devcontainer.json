@@ -1,0 +1,19 @@
+{
+  "name": "DevSecOps & Go Mentor Env",
+  "image": "https://microsoft.com",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {},
+    "ghcr.io/devcontainers/features/node:1": {},
+    "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {}
+  },
+  "postCreateCommand": "pip install --break-system-packages pypdf ebooklib beautifulsoup4 && go install https://github.com",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "saoudrizwan.claude-dev",
+        "golang.go",
+        "ms-azuretools.vscode-docker"
+      ]
+    }
+  }
+}

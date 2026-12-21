@@ -1,0 +1,5 @@
+books/*
+!books/.gitkeep
+.venv/
+__pycache__/
+*.env
