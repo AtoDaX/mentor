@@ -73,3 +73,28 @@
 Артефакты: `workspace/diagnostic/go/main.go` (гонка, утечки, SQL),
 `.../linux/monitor.sh` (Bash), `.../docker/{Dockerfile,deployment.yaml}`,
 `.../cicd/.github/workflows/build.yml`. Полный разбор ошибок — в `roadmap/memory_log.md`.
+
+## 2026-12-21 — уточнение по репозиторию `http-api`
+
+Изучен реальный код проекта (`AtoDaX/http-api`). Наблюдения:
+
+| Область | Факт | Оценка |
+| :-- | :-- | :-- |
+| Архитектура HTTP | `net/http` `ServeMux` с методами, `slog`, graceful shutdown, таймауты | 🟢 выше ожидаемого |
+| Работа с БД | `pgxpool` с лимитами и `Ping`, параметризованные запросы, `rows.Close/Err` | 🟢 хорошо |
+| Миграции | `golang-migrate`, 4 миграции (items, индекс, stock, purchases) | 🟢 есть |
+| Транзакции | `pgx.Tx`/`FOR UPDATE` в коде отсутствуют | 🔴 надо закрыть (R1) |
+| Аутентификация | JWT/RBAC отсутствуют | 🔴 R2 |
+| Тесты | `*_test.go` нет | 🔴 R3 |
+| Docker/CI | только `docker-compose.yml`; Dockerfile и workflow нет | 🔴 R3–R4 |
+| Баг | `List`/`GetByID`/`Update` не выбирают `stock` → в ответах `0` | 🟡 фикс в R1 |
+
+**Вывод:** сервис — хорошая база для MVP; критично закрыть транзакции, auth, тесты, затем контейнер и CI.
+
+## 2026-12-21 — среда (WSL)
+
+- WSL: ~5,8 ГиБ RAM (занято ~3,7), 4 vCPU, диск свободен.
+- Docker из WSL был недоступен (демон Docker Desktop не отвечал) → первым шагом R1 включить интеграцию.
+- `kind`, `k3d`, `kubectl`, `helm` не установлены (ставим в R5).
+- Promtail снят с поддержки (2026) → в стеке логов используем Grafana Alloy.
+
